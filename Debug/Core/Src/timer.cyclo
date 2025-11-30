@@ -1,0 +1,10 @@
+../Core/Src/timer.c:8:6:TIME_SetTimeOut	1
+../Core/Src/timer.c:14:10:TIME_GetTimeOut	1
+../Core/Src/timer.c:21:6:HAL_IncTick	2
+../Core/Src/timer.c:34:10:HAL_GetTick	1
+../Core/Src/timer.c:40:10:TIME_GetMicroSec_SYSTICK	2
+../Core/Src/timer.c:61:10:TIME_GetMilliSec_SYSTICK	1
+../Core/Src/timer.c:66:10:TIME_GetMicroSec	1
+../Core/Src/timer.c:74:10:TIME_GetMilliSec	1
+../Core/Src/timer.c:82:6:TIME_DelayMilliSec	2
+../Core/Src/timer.c:88:6:TIME_DelayMicroSec	2

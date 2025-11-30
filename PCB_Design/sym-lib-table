@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LD39200DPUR")(type "KiCad")(uri "${KIPRJMOD}/custom_symbols/LD39200DPUR.kicad_sym")(options "")(descr ""))
+)

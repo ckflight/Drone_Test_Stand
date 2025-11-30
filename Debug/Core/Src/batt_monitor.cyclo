@@ -1,0 +1,13 @@
+../Core/Src/batt_monitor.c:27:15:_reset_internal	1
+../Core/Src/batt_monitor.c:33:16:_matek_get_voltage	1
+../Core/Src/batt_monitor.c:38:16:_matek_get_current	1
+../Core/Src/batt_monitor.c:43:15:_parse_single_message	5
+../Core/Src/batt_monitor.c:73:17:_parse_matek_messages_internal	3
+../Core/Src/batt_monitor.c:88:15:_batt_monitor_get_average_voltage	2
+../Core/Src/batt_monitor.c:98:16:_batt_monitor_get_average_current	2
+../Core/Src/batt_monitor.c:108:13:batt_monitor_init	1
+../Core/Src/batt_monitor.c:114:13:batt_monitor_insert_msg	4
+../Core/Src/batt_monitor.c:130:13:batt_monitor_calculate_averages	1
+../Core/Src/batt_monitor.c:137:14:batt_monitor_get_voltage_av	1
+../Core/Src/batt_monitor.c:142:14:batt_monitor_get_current_av	1
+../Core/Src/batt_monitor.c:147:13:batt_monitor_reset	1
